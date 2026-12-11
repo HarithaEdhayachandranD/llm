@@ -1,0 +1,11 @@
+matplotlib
+sentence-transformers
+diffusers
+transformers
+numpy
+pandas
+scikit-learn
+google-genai
+pypdf
+langchain
+langchain-text-splitters
